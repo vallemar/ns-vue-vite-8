@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "createdAt": "2026-06-10T22:20:52.684Z",
+  "hash": "c1a39ad69885c501f955ade92906e70adca3f5e6",
+  "modules": {
+    "@nativescript/core": {
+      "id": "@nativescript/core",
+      "exports": {
+        "*": true
+      }
+    },
+    "@valor/nativescript-websockets": {
+      "id": "@valor/nativescript-websockets",
+      "exports": {
+        "*": true
+      }
+    },
+    "nativescript-vue": {
+      "id": "nativescript-vue",
+      "exports": {
+        "*": true
+      }
+    }
+  },
+  "aliases": {
+    "@nativescript/core/index": "@nativescript/core",
+    "@nativescript/core/index.js": "@nativescript/core",
+    "@nativescript/core/index.android.js": "@nativescript/core",
+    "@nativescript/core/index.ios.js": "@nativescript/core",
+    "@nativescript/core/index.visionos.js": "@nativescript/core",
+    "@valor/nativescript-websockets/index": "@valor/nativescript-websockets",
+    "@valor/nativescript-websockets/index.js": "@valor/nativescript-websockets",
+    "@valor/nativescript-websockets/index.android.js": "@valor/nativescript-websockets",
+    "@valor/nativescript-websockets/index.ios.js": "@valor/nativescript-websockets",
+    "@valor/nativescript-websockets/index.visionos.js": "@valor/nativescript-websockets",
+    "nativescript-vue/index": "nativescript-vue",
+    "nativescript-vue/index.js": "nativescript-vue",
+    "nativescript-vue/index.android.js": "nativescript-vue",
+    "nativescript-vue/index.ios.js": "nativescript-vue",
+    "nativescript-vue/index.visionos.js": "nativescript-vue"
+  }
+}

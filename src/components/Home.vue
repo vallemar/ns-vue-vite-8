@@ -5,26 +5,28 @@ import {
   onMounted,
   onUnmounted,
   $navigateTo,
-} from 'nativescript-vue';
-import Details from './Details.vue';
+} from "nativescript-vue";
+import Details from "./Details.vue";
+import { a } from "./../test";
+import { b, c, dd } from "./../test2";
 
 const counter = ref(0);
 const message = computed(() => {
-  return `Blank {N}-Vue app: ${counter.value}`;
+  return `Blank {N}-Vue app: ${a} ${b} ${c.value} ${dd()} ${counter.value}`;
 });
 
 function logMessage() {
-  console.log('You have tapped the message!');
+  console.log("You have tapped the message!");
 }
 
 let interval: any;
 onMounted(() => {
-  console.log('mounted');
+  console.log("mounted");
   interval = setInterval(() => counter.value++, 100);
 });
 
 onUnmounted(() => {
-  console.log('unmounted');
+  console.log("unmounted");
   clearInterval(interval);
 });
 </script>
@@ -33,7 +35,7 @@ onUnmounted(() => {
   <Frame>
     <Page>
       <ActionBar>
-        <Label text="Home" class="font-bold text-lg" />
+        <Label text="Homasdfasdfed" class="font-bold text-lg" />
       </ActionBar>
 
       <GridLayout rows="*, auto, auto, *" class="px-4">
